@@ -78,7 +78,7 @@ The computational workflow comprises the following stages:
 
 The supporting molecular dataset, descriptor tables, research figures, and machine-learning notebook are publicly available in this GitHub repository.
 
-The Gaussian computational output files for the eight selected molecular candidates are provided separately as a downloadable asset in the Releases section.
+The Gaussian computational output files for the eight selected molecular candidates are available as a downloadable archive in the [GitHub Releases (v1.0)](https://github.com/laibanaeem671-sudo/Supporting-Information-ML-NLO/releases/tag/v1.0) section.
 
 ## Citation
 
